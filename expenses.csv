@@ -1,0 +1,37 @@
+id,expense_date,category,description,amount,payment_mode
+1,2026-09-02,Food,"Lunch at canteen",120.00,UPI
+2,2026-09-04,Travel,"Bus pass",600.00,UPI
+3,2026-09-07,Food,Groceries,850.00,Card
+4,2026-09-10,Bills,"Mobile recharge",299.00,UPI
+5,2026-09-12,Entertainment,"Movie tickets",400.00,UPI
+6,2026-09-15,Shopping,Kurta,1500.00,Card
+7,2026-09-18,Food,"Dinner with friends",650.00,UPI
+8,2026-09-20,Education,"Course material",900.00,UPI
+9,2026-09-22,Travel,"Auto fare",180.00,Cash
+10,2026-09-25,Food,Snacks,150.00,Cash
+11,2026-09-27,Bills,"Electricity bill",780.00,UPI
+12,2026-09-29,Shopping,Stationery,320.00,Cash
+13,2026-10-01,Travel,"Bus pass",600.00,UPI
+14,2026-10-03,Food,Groceries,920.00,Card
+15,2026-10-05,Food,Lunch,130.00,UPI
+16,2026-10-08,Bills,"Mobile recharge",299.00,UPI
+17,2026-10-11,Entertainment,"OTT subscription",199.00,Card
+18,2026-10-14,Shopping,"Festival shopping",4800.00,Card
+19,2026-10-16,Food,Sweets,450.00,Cash
+20,2026-10-19,Education,"Online course fee",1200.00,UPI
+21,2026-10-21,Travel,"Train ticket home",350.00,UPI
+22,2026-10-24,Food,"Dinner out",700.00,UPI
+23,2026-10-27,Bills,"Electricity bill",820.00,UPI
+24,2026-10-30,Entertainment,Movie,420.00,UPI
+25,2026-11-01,Travel,"Bus pass",600.00,UPI
+26,2026-11-03,Food,Groceries,1050.00,Card
+27,2026-11-06,Food,Lunch,140.00,UPI
+28,2026-11-08,Bills,"Mobile recharge",299.00,UPI
+29,2026-11-10,Shopping,Headphones,1800.00,Card
+30,2026-11-12,Food,"Dinner with friends",800.00,UPI
+31,2026-11-15,Education,"Printouts and notes",250.00,Cash
+32,2026-11-17,Entertainment,"Game subscription",350.00,Card
+33,2026-11-19,Travel,"Auto fare",200.00,Cash
+34,2026-11-21,Food,Snacks,180.00,Cash
+35,2026-11-23,Bills,"Electricity bill",850.00,UPI
+36,2026-11-25,Food,Cafe,380.00,UPI
